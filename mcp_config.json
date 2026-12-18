@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "mb": {
+      "url": "https://motion-builder.pages.dev/api/mcp",
+      "headers": { "Authorization": "Bearer ${MB_MCP_TOKEN}" },
+      "variables": [
+        { "name": "MB_MCP_TOKEN", "title": "Motion Builder MCP token (starts with mbt_)", "link": "https://motion-builder.pages.dev" }
+      ]
+    }
+  }
+}

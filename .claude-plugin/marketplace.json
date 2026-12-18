@@ -1,0 +1,6 @@
+{
+  "name": "taimo",
+  "description": "Motion Builder skills with tool-specific setup for its hosted MCP server.",
+  "owner": { "name": "TAIMO" },
+  "plugins": [{ "name": "motion-builder", "source": "./" }]
+}

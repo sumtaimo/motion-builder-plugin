@@ -1,0 +1,57 @@
+{
+  "$comment": "Layer 5: real client requests an agent connected to the hosted MCP must handle. `search` is what the agent passes to list_components (with `category` when set); `expect.top` lists acceptable first picks; `expect.answer` are facts the hosted answers must carry so an agent without this skill still does the right thing (server rules and afterCopy); `expect.skill` is what the skill adds on top. scripts/tests/mcp.test.mjs runs every case against the real hosted tool code and catalogue. It is a scripted check of the answers, not a run with an outside AI model.",
+  "skill": "motion-builder-client",
+  "cases": [
+    {
+      "id": "pricing-nextjs",
+      "prompt": "Add a pricing section with a monthly and yearly switch to my Next.js landing page.",
+      "search": "pricing",
+      "expect": {
+        "top": ["PricingToggle"],
+        "answer": ["afterCopy names the parts to fetch", "afterCopy keeps the licence line and porting.keep", "use client is kept (server rules)"],
+        "skill": ["presets and exampleProps as a starting point"]
+      }
+    },
+    {
+      "id": "onboarding-steps",
+      "prompt": "Add onboarding steps to the first screen of my app.",
+      "search": "onboarding steps for an app",
+      "expect": {
+        "top": ["OnboardingSteps"],
+        "answer": ["afterCopy names the parts to fetch", "theme says it follows --mb-accent"],
+        "skill": ["theme.token true means the brand tokens colour it, no prop needed"]
+      }
+    },
+    {
+      "id": "brand-hero-webgl",
+      "prompt": "Put a moving background in our brand colour behind the hero.",
+      "search": "hero background",
+      "category": "Backgrounds",
+      "expect": {
+        "top": ["MeshGradient"],
+        "answer": ["webgl is true", "theme names the colors prop", "grade_code flags a second WebGL background"],
+        "skill": ["theme.token false means pass the brand colour through theme.props"]
+      }
+    },
+    {
+      "id": "update-edited-copy",
+      "prompt": "Update the PricingToggle we copied last month. We changed its labels.",
+      "search": "pricing toggle",
+      "expect": {
+        "top": ["PricingToggle"],
+        "answer": ["server rules say merge by hand, never overwrite", "afterCopy says the same"],
+        "skill": ["copy-and-own.md: keep the file name and default export"]
+      }
+    },
+    {
+      "id": "token-removed",
+      "prompt": "Keep building the dashboard. (The token was removed while the agent worked.)",
+      "search": "dashboard",
+      "expect": {
+        "top": [],
+        "answer": ["the refusal says to make a new token in the MCP dialog", "server rules say stop and tell the person"],
+        "skill": []
+      }
+    }
+  ]
+}
