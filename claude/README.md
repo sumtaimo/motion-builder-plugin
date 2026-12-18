@@ -1,17 +1,15 @@
-# Motion Builder for Claude
+# Motion Builder by TAIMO
 
-Four small skills and the hosted Motion Builder MCP server, for Claude Code and Claude: pick motion components for a screen, apply your brand, copy and change a component safely, and check the result.
+Four small skills and the hosted Motion Builder MCP server. They help Claude pick motion components for a screen, apply your brand, copy and change a component safely, and check the result.
 
-## Before you start
+## What you need
 
-1. Sign in on [motion-builder.pages.dev](https://motion-builder.pages.dev) and ask for MCP access in the MCP dialog. TAIMO approves each person.
-2. In the same dialog, make a token and copy it. It starts with `mbt_` and is shown once.
+- An account on [motion-builder.pages.dev](https://motion-builder.pages.dev) with MCP access. Ask for access in the MCP dialog there; TAIMO approves each person.
+- A token from the same dialog. It starts with `mbt_` and is shown once. Claude asks for it and keeps it in its credential store.
 
-## Turn it on
+## Try it
 
-Add Motion Builder by TAIMO from the Claude plugin directory. Claude asks for the token when the plugin is turned on and keeps it in its credential store. Then ask: "Use Motion Builder to list components for a pricing page."
-
-Setup for other tools is in the [repository README](https://github.com/sumtaimo/motion-builder-plugin#readme).
+Ask: "Use Motion Builder to list components for a pricing page."
 
 ## Licence
 
