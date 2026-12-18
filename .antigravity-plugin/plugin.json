@@ -1,8 +1,8 @@
 {
   "name": "motion-builder",
   "displayName": "Motion Builder",
-  "description": "Four Motion Builder skills with tool-specific setup for the hosted MCP server: pick components, apply your brand, copy and change components safely, and check the result.",
-  "version": "1.0.2",
+  "description": "Four skills and the hosted Motion Builder MCP server: pick motion components for a screen, apply your brand, copy and change a component safely, and check the result.",
+  "version": "1.0.3",
   "author": { "name": "TAIMO" },
   "homepage": "https://motion-builder.pages.dev",
   "repository": "https://github.com/sumtaimo/motion-builder-plugin",
