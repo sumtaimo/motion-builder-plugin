@@ -14,7 +14,7 @@ description: >-
 
 # Motion Builder: start here
 
-Motion Builder serves original, single-file React + Tailwind v4 motion components through a hosted MCP server. Your tool copies a component into the user's project; from then on the copy is theirs to change. This plugin includes four small skills and tool-specific MCP setup: Claude Code and Antigravity connect through the plugin; Codex and other tools use the setup from the MCP dialog.
+Motion Builder serves original, single-file React + Tailwind v4 motion components through a hosted MCP server. Your tool copies a component into the user's project; from then on the copy is theirs to change. This plugin includes four small skills and the connection to that server.
 
 ## Core rules
 
@@ -38,10 +38,6 @@ The server sends these same seven lines to every connected tool, word for word. 
 
 A normal request runs pick, then own, with brand in between when the user has a brand. A tool named here but missing from the tool list is switched off for now: skip that step and say so.
 
-## First time in a project
-
-Offer once to add the Motion Builder block to the project's `AGENTS.md` (and, when needed, a pointer from `CLAUDE.md`), as [references/agent-file.md](references/agent-file.md) says. Add or update only that block; never overwrite the rest of the file.
-
 ## What it cannot do
 
 - It serves React + Tailwind components only; for another stack, port one with `get_component` and its `porting` answer.
@@ -52,7 +48,7 @@ Offer once to add the Motion Builder block to the project's `AGENTS.md` (and, wh
 
 | The message says | Tell the user |
 | --- | --- |
-| No token, the token has ended (tokens work 90 days), or it is not valid any more | Make a new token in the MCP dialog on the Motion Builder site and set it in your tool's MCP setup. |
+| No token, the token has ended (tokens work 90 days), or it is not valid any more | Make a new token in the MCP dialog on the Motion Builder site and enter it in the plugin's options. |
 | Access is not turned on | TAIMO approves each person; they can ask in the MCP dialog. |
 | The daily limit is reached | When it resets (the message says); after the code limit, search and props still work. |
 

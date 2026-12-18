@@ -26,12 +26,12 @@ The fields the hosted tools return, and what to do with each. Read the one you n
 - `theme`: `token: true` means it follows `--mb-accent` (from `make_palette` or `make_brand`); otherwise pass the colours through the props `theme.props` names.
 - `webgl: true`: it draws with WebGL. Keep at most one such component on a screen.
 - `notFor`: what it looks right for but is not, with what to use instead.
-- `packages`: npm packages to install with the user's package manager (every item is zero-dependency today, so it is empty; `afterCopy` names any that appear). `parts`: other Motion Builder components it imports; fetch each with its own `get_component` call and save it next to it.
+- `packages`: other packages the component needs in the user's project (every item is zero-dependency today, so it is empty; `afterCopy` names any that appear). `parts`: other Motion Builder components it imports; fetch each with its own `get_component` call and save it next to it.
 - `renamedFrom`: the name you asked for is old. Use the new `name` in imports and file names.
 - `porting`: how to move the React file to another stack, and the `keep` list that must still hold after the port.
 - `quota`: calls and code downloads left today, and `resetAt`.
 - `file` (with `includeSource`): `path` and `code`. The first line is the licence line; keep it.
-- `afterCopy` (with `includeSource`): the steps right after saving the file: what to install, which parts to fetch, and the copy-and-own reminder. Do each one.
+- `afterCopy` (with `includeSource`): the steps right after saving the file: which packages it needs, which parts to fetch, and the copy-and-own reminder. Do each one.
 
 ## make_brand and make_palette
 

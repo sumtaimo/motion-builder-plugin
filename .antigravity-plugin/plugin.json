@@ -2,7 +2,7 @@
   "name": "motion-builder",
   "displayName": "Motion Builder by TAIMO",
   "description": "Four skills and the hosted Motion Builder MCP server: pick motion components for a screen, apply your brand, copy and change a component safely, and check the result.",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "author": { "name": "TAIMO" },
   "homepage": "https://motion-builder.pages.dev",
   "repository": "https://github.com/sumtaimo/motion-builder-plugin",
