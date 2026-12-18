@@ -2,7 +2,7 @@
 
 ## Report a problem
 
-Email **taimosum@gmail.com** with "Security" in the subject. Say what you found, how to see it again, and what it could let someone do. Please do not post it in a public issue first.
+Email **motionbuilder.hello@gmail.com** with "Security" in the subject. Say what you found, how to see it again, and what it could let someone do. Please do not post it in a public issue first.
 
 TAIMO replies within **3 working days**, says what will be done, and tells you when it is fixed. A serious problem (one that exposes component code without a token, another person's account or tokens, or lets someone run code on the server) is looked at the same day where possible.
 
