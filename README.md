@@ -32,7 +32,7 @@ The plugin is published at [github.com/sumtaimo/motion-builder-plugin](https://g
 | Codex | `codex plugin marketplace add sumtaimo/motion-builder-plugin`, then install Motion Builder from the plugin list | Codex gets the skills from the plugin. Connect the server with the Codex setup from the MCP dialog (`~/.codex/config.toml`). |
 | Other tools | Copy the four folders in `skills/` into your tool's skills folder | Connect the server with the setup from the MCP dialog. |
 
-No GitHub access? On the Skills tab of the site, open "Motion Builder for your app" and download the same plugin as a ZIP (signed in). Unzip it into a folder you keep, for example `~/.motion-builder/`, and use that folder path in the commands above.
+No GitHub access? On the Skills tab of the site, open "Motion Builder for your app" and download the same plugin as a ZIP (signed in). Unzip it into a folder you keep, for example `~/.motion-builder/motion-builder-client`, and use that folder path in the commands above.
 
 Then ask your tool: "Use Motion Builder to list components for a pricing page."
 
@@ -44,7 +44,7 @@ The server is always the newest, so the tools and their answers need nothing fro
 | --- | --- |
 | Claude Code | `claude plugin marketplace update taimo`, then `claude plugin update motion-builder@taimo`, then start it again. To have this done for you: `/plugin`, Marketplaces, `taimo`, turn on auto-update. |
 | Codex | `codex plugin marketplace upgrade taimo`, then start a new session. |
-| Antigravity | Run the install command again. If it says the plugin is already there, remove it first. |
+| Antigravity | Run the install command again. It replaces the old plugin. |
 | ZIP or other tools | Download the ZIP again from the Skills tab and copy the four folders over the old ones. |
 
 ## Keep the rules in your project (Claude Code and Codex)

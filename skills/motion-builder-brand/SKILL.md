@@ -29,13 +29,16 @@ Follow the core rules in motion-builder-guide; the server sends them too.
 
 - A component with `theme.token` false takes the brand through the props `theme.props` names: pass the colour there, never edit its code for colour alone.
 - Use the user's own brand values when they gave them (a Tailwind theme, a hex colour, a font); never invent a brand colour. A colour must be hex: turn a name such as "navy" into hex first.
+- Corners, cards and buttons for the whole brand: `form` (`options.form` lists them). For one screen only, `corners`, `texture` or a dark `ground` go in `screen` of `plan_section`.
+- More than one brand colour: `make_palette` with `brand` and `colors`, then its `recipe` as `palette` in `make_brand`.
+- A mark with no tile comes with a white version for dark pages, `mark-white.svg`.
 - To change one thing later, send the `recipe` back with only that. Parts tuned alone go into `make_brand` as their recipe.
-- `make_mark` draws Latin letters and digits. For Khmer letters, or their own logo picture, send the person to the Logo mark tool in the Editor on the Motion Builder site.
+- `make_mark` takes one or two Latin letters or digits, or one Khmer letter. For more Khmer letters, or their own logo picture, send the person to the Logo mark tool in the Editor on the Motion Builder site.
 - These tools start switched off for some accounts. If one is missing from the tool list, say so and pass the colour through props instead.
 
 ## Keep the idea
 
-A brand is more than its colours. `plan_section` hands over `DESIGN.md` with a screen: the one idea of this business, where it goes on, its voice, and what the person decided. If the project has one, read it first and do not start a new brand. If not, save it, write its open lines from what the person told you, and add each new decision. Every screen lets the idea do something new; the first page people see is the loud one.
+A brand is more than its colours. `plan_section` hands over `DESIGN.md` in the `core.css and DESIGN.md` call that a screen's `next` names: the one idea of this business, where it goes on, its voice, and what the person decided. If the project has one, read it first and do not start a new brand. If not, save it, write its open lines from what the person told you, and add each new decision. Every screen lets the idea do something new; the first page people see is the loud one.
 
 ## Report
 

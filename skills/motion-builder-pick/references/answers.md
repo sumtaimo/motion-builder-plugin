@@ -13,16 +13,18 @@ The fields the hosted tools return, and what to do with each. Read the one you n
 - `items[].fit` and `items[].why`: how well each hit fits and which words matched. A `some` hit that matched only in its description needs a `get_component` look before you choose it.
 - `ruledOut`: controls that take another kind of value than the one asked for (a slider when a text field was asked for), each with the reason. Do not use them for that job.
 - `fallback`: what to do when nothing fits: a native element, short advice, or `make_motion` for a video. `asFile`: the same `make_motion` step beside items, when the request may mean a clip of their logo and not a logo on the page.
-- `icons`, `look`, `missing`, `iconNames` (when you asked for icons): our own drawings as SVG, the look they came in, the pictures we do not have, and every name when you named none.
+- `icons`, `look`, `missing`, `iconNames` (when you asked for icons): our own drawings as SVG, the look they came in, the pictures we do not have, and every name when you named none. With "animated" in the words, each icon has its `act`, and `motion` is the one file that plays them.
 - `sets` and `collection`: product sets an item belongs to. Pass a set id as `collection` to list the parts made for that kind of product.
 - `webgl` (what you send): `false` leaves out components that draw with WebGL, for a screen that already has one; `true` lists only them. Leave it out to list both. Hits that draw with WebGL carry `webgl: true`.
 
 ## plan_section
 
-- `match`: `job` (a working screen with its business rules), `product` (a kind of software, such as docs, chat or analytics: `product` says how such a tool is framed, what everyone builds and should not be copied, the `screens` that are ready, each one call, and what is `missing`), `found` (a page recipe; with `product` beside it, its parts are parts, so read `design` first), `set` (parts for that kind of product), `page` (a page the person made in the Editor: keep its order and words) or `none`.
+- `match`: `job` (a working screen with its business rules), `product` (a kind of software, such as docs, chat or analytics: `product` says how such a tool is framed, what everyone builds and should not be copied, the `directions` for its main screen, the other `screens` that are ready, each one call, and what is `missing`), `found` (a page recipe; with `product` beside it, its parts are parts, so read `design` first), `set` (parts for that kind of product), `page` (a page the person made in the Editor: keep its order and words), `part` (something added to a screen they have: do what `keep` and its "add" list say, with no new brand), `help` (the answer to `screen: {}`), `core` (`core.css` and `DESIGN.md`, and in `files` what the chosen screen still needs: save those too) or `none`.
 - `screen` (what you send): the person's own words and data as an object, so the code comes back in them. `{}` answers with what it takes for this request. `yours` says the same beside a first guess.
 - With `job`: `request` is what their words ask for: `request.has` is in the screen already, `request.add` is yours to build. `job` holds the goal, `flow`, `rules`, `states` and what the `server` does; `ask` is what only the person knows; `files` are the rules file and a sample app to run it; `then` names the next screens of the same business, each an `intent` for a new call.
+- `notCovered`, with a job: what they asked for that this screen does not have. Build each, or tell the person it is left out.
 - `design`, with some jobs: `directions` that differ in how the page is built, each with its `signature` (the one idea people remember; theirs is better), `pieces` by name, and `swap`, the library parts that can take a place. With no taste in the request there is no `starter` yet: choose, then call again with `screen: { layout, pieces }`, or write the screen yourself on the hook in `files`.
+- `product.directions`: whole looks for the main screen, each with whom it `suits`, what is `biggest` and its `signature`. Choose with the person, then call again with the same `intent` and `screen: { layout, name }`. `design.shown` is the one you got, and `design.others` the rest. `screen` also takes `corners`, `texture`, `look` and `ground` for this one screen.
 - `own` and `build`: how to get a screen that is none of ours: a staff list from `screen`, or the pieces and rules to build with.
 - `recipes` or `sets`: what to build, part by part, in build order. Use the parts your screen needs.
 - `task` and `reason`: what the planner read your words as (a working screen, a page for visitors, or both). If that is wrong, call again with clearer words.
@@ -34,6 +36,7 @@ The fields the hosted tools return, and what to do with each. Read the one you n
 - `names` (what you send): a list of up to 10 names reads all their props in one call. The answer has `items` (one entry each, the fields below), `porting` once, and `missing` for names that matched nothing. It never returns code: for code, call with `name` and `includeSource: true`, one component per call.
 - `required` and `props`: the exact names, types and defaults. `range` and `options` are the values the item was tuned for.
 - `shapes`: the fields inside array and object props (an FAQ's items take `q` and `a`). Use them instead of guessing.
+- `onlyWhen`, on a prop: it does something only when the other prop it names has that value.
 - `exampleProps` and `presets`: values that look right as they are. Start from one and change what the app needs.
 - `variants`: two or three looks of the same item. Pick one first and pass its `sets` as they are; a prop in its `styleProps` works only in the styles that list it. `list_components` shows the style names as `variants`.
 - `pairsWith`: up to four items that sit next to it on a screen (never a second WebGL item). `preview`: its page on the Motion Builder site; give the link to the person so they can see it move before you copy it.
@@ -61,6 +64,15 @@ The fields the hosted tools return, and what to do with each. Read the one you n
 - Not React: `make_brand` needs `stack: "any"`, then write its `files` and `anyStack`. `make_palette`, `make_type`, `make_mark`, `make_sound` and web `make_motion` give `anyStack` in the same answer. A shader, ascii or layers background is React only.
 - `words` (`make_surface`): the text colour and the shade that keep words readable on it.
 
+## make_motion
+
+- The first answer lists the settings of the `scene` you named. Call again with yours. To change a clip later, send its `recipe` and, in `scene`, only what changes.
+- `say` (a film): turns the person's own words into scenes. Read `notes` for anything left out.
+- `adds` (a scene in a film): puts a button, a badge, a sticker, a photo or a cursor that presses on top of it, when the settings list `adds`.
+- `captions` holds what is said, and `captions2` the same rows in a second language, such as Khmer.
+- `checks`: fix every line before you give the link.
+- `feel` with no `scene`: motion tokens for a web page, not a video.
+
 ## grade_code and check_brand
 
 - Send one whole `.tsx` file with its imports. Without the imports `grade_code` answers `ok: false` with a status saying it had too little to check.
@@ -68,4 +80,6 @@ The fields the hosted tools return, and what to do with each. Read the one you n
 - In `check_brand` every `fix` is advice in words, not an edit; choose the token yourself.
 - `status: "copy"`: the file is a Motion Builder copy. `grade_code` checked its first line, reduced motion and cleanup, not your own edits; `check_brand` leaves its colours alone. Check the page that uses it too.
 - A finding `unknown-item`: Motion Builder has no component of that name. If you wrote it yourself, that is fine; if not, the name was invented: search for the real one.
+- `status: "nothing_of_ours"`: the file has no Motion Builder component in it. That is no pass and no mistake: run `check_brand` on it instead.
+- `look.seen`: what makes the page look unfinished. It fails nothing. Mend it and send the file again, three rounds at most, and keep whatever the person asked for.
 - `coverage: true`: lists what was checked and what was not. Rendering and app flows are never checked here: look in a browser.

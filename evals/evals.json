@@ -119,8 +119,8 @@
       "expect": {
         "top": [],
         "match": "none",
-        "answer": ["the fallback says how to build it"],
-        "skill": ["say nothing fits and build it; never bend another component into it"]
+        "answer": ["the fallback says how to build it", "plan_section with \"kanban board\" gives a working board with its rules"],
+        "skill": ["no component fits, so call plan_section with the short name before you say so; never bend another component into it"]
       }
     },
     {
@@ -151,6 +151,52 @@
         "top": ["LikeButton"],
         "answer": ["porting says how to move the component", "make_brand with stack any gives files for any stack"],
         "skill": ["keep everything in porting.keep"]
+      }
+    },
+    {
+      "id": "finance-app",
+      "prompt": "Make a finance app for my shop, so I can see if my money will last until the end of the month.",
+      "search": "money over time",
+      "product": "finance",
+      "expect": {
+        "top": [],
+        "answer": [
+          "plan_section gives directions for the main screen and no code yet",
+          "with a direction chosen it gives a working screen, and next names its own make_brand arguments",
+          "the core.css and DESIGN.md call brings the files the screen still needs"
+        ],
+        "skill": [
+          "show the directions and say which one you would take before any code",
+          "save the files of both answers, then change the words and data files it names"
+        ]
+      }
+    },
+    {
+      "id": "add-to-screen",
+      "prompt": "Add dark mode to my settings screen.",
+      "search": "dark mode switch",
+      "expect": {
+        "top": [],
+        "answer": [
+          "plan_section says what stays and what to add"
+        ],
+        "skill": [
+          "follow keep and add; make no new brand and no new page"
+        ]
+      }
+    },
+    {
+      "id": "own-page-check",
+      "prompt": "Check the account page you wrote yourself.",
+      "search": "account settings",
+      "expect": {
+        "top": [],
+        "answer": [
+          "grade_code says nothing_of_ours and names check_brand"
+        ],
+        "skill": [
+          "say that it is no pass, run check_brand, and mend what look.seen lists, three rounds at most"
+        ]
       }
     }
   ]

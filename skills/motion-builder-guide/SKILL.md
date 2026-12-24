@@ -14,7 +14,7 @@ description: >-
 
 # Motion Builder: start here
 
-Motion Builder serves original, single-file React + Tailwind v4 motion components through a hosted MCP server. Your tool copies a component into the user's project; from then on the copy is theirs to change. This plugin includes four small skills and tool-specific MCP setup: Claude Code and Antigravity connect through the plugin; Codex and other tools use the setup from the MCP dialog. This is plugin version 1.0.15. Every server answer names the newest one in `catalog.plugin`. When that is higher, follow the server where the two differ (it serves these skills too, as `skill://` resources), and tell the person once that the Skills tab on the Motion Builder site shows how to update.
+Motion Builder serves original, single-file React + Tailwind v4 motion components through a hosted MCP server. Your tool copies a component into the user's project; from then on the copy is theirs to change. This plugin includes four small skills and tool-specific MCP setup: Claude Code and Antigravity connect through the plugin; Codex and other tools use the setup from the MCP dialog. This is plugin version 1.0.16. Every server answer names the newest one in `catalog.plugin`. When that is higher, follow the server where the two differ (it serves these skills too, as `skill://` resources), and tell the person once that the Skills tab on the Motion Builder site shows how to update.
 
 ## Core rules
 
@@ -48,7 +48,7 @@ Offer once to add the Motion Builder block to the project's `AGENTS.md` (and, wh
 - Components are React + Tailwind; for another stack, port one with `get_component` and its `porting` answer. Brand files also come with no framework.
 - It returns no video file: `make_motion` gives a link the person opens to save the MP4.
 - It never checks how a page looks in a browser: `grade_code` reads code only.
-- When `list_components` says the match is none, or weak and the first item does not do the job, nothing in the catalogue fits: say so and build that part yourself.
+- When `list_components` says the match is none, or weak and the first item does not do the job, nothing in the catalogue fits: say so and build that part yourself. For a whole working screen (a board, a staff list), call `plan_section` with its short name before you say so.
 
 ## When the server refuses
 

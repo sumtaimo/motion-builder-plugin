@@ -38,6 +38,6 @@ A copy nobody edited can be replaced. For one the user edited: fetch the new ver
 
 ## Check
 
-Run `grade_code` on each page that uses a copy, with its imports, and fix every error. On a copy itself it answers `status: "copy"`: it checks the first line, reduced motion and cleanup, not your own edits, so read those yourself against `porting.keep`. `coverage: true` says what it checked; it reads code only, so it is never a browser check.
+Run `grade_code` on each page that uses a copy, with its imports, and fix every error. Then mend what `look.seen` lists and send it again, three rounds at most, keeping what the person asked for. `status: "nothing_of_ours"` is no pass: run `check_brand` on that file. On a copy itself it answers `status: "copy"`: it checks the first line, reduced motion and cleanup, not your own edits, so read those yourself against `porting.keep`. `coverage: true` says what it checked; it reads code only, so it is never a browser check.
 
 Say what you added, what you changed in each copy, and what you could not check.
