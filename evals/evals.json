@@ -52,6 +52,106 @@
         "answer": ["the refusal says to make a new token in the MCP dialog", "server rules say stop and tell the person"],
         "skill": []
       }
+    },
+    {
+      "id": "video-tiktok",
+      "prompt": "Make a short promo video of our cafe for TikTok.",
+      "search": "promo video for tiktok",
+      "expect": {
+        "top": [],
+        "match": "none",
+        "names": "make_motion",
+        "answer": ["the fallback names make_motion with a scene", "the answer has a link and says what the person does with it"],
+        "skill": ["say it is a link to open and save as MP4, not a finished file", "never invent a price or a review"]
+      }
+    },
+    {
+      "id": "logo-animation",
+      "prompt": "Animate my logo as a gif.",
+      "search": "animate my logo as a gif",
+      "expect": {
+        "top": [],
+        "match": "weak",
+        "names": "make_motion",
+        "answer": ["asFile offers a clip of the logo beside the components"],
+        "skill": ["say it makes an MP4 and no GIF"]
+      }
+    },
+    {
+      "id": "brand-background",
+      "prompt": "Make a moving background in our colour #0F766E.",
+      "search": "moving background in our colour",
+      "category": "Backgrounds",
+      "expect": {
+        "top": [],
+        "names": "make_surface",
+        "answer": ["next offers a ready background and one made for the page"],
+        "skill": ["use one of the two, never both", "one WebGL drawing on a screen"]
+      }
+    },
+    {
+      "id": "khmer-payment",
+      "prompt": "ធ្វើទំព័របង់ប្រាក់ឱ្យខ្ញុំ",
+      "search": "ទំព័របង់ប្រាក់",
+      "plan": "payment",
+      "expect": {
+        "top": ["PrintReceipt", "ScanFrame", "CheckoutSuccess"],
+        "match": "good",
+        "answer": ["plan_section reads the Khmer words and gives a working order and payment screen in Khmer"],
+        "skill": ["ask for the riel rate and the bank; never invent a payment code"]
+      }
+    },
+    {
+      "id": "long-sentence",
+      "prompt": "I run a small dental clinic in Phnom Penh and patients call all day; please make a page where they can pick a day and time by themselves",
+      "search": "pick a day and time",
+      "plan": "booking",
+      "expect": {
+        "top": [],
+        "answer": ["plan_section finds the booking job in the whole sentence"],
+        "skill": ["ask for the opening hours, the services and how many patients at once", "keep the rules file and check again on the server"]
+      }
+    },
+    {
+      "id": "nothing-fits",
+      "prompt": "Add a kanban board to our project page.",
+      "search": "kanban board",
+      "expect": {
+        "top": [],
+        "match": "none",
+        "answer": ["the fallback says how to build it"],
+        "skill": ["say nothing fits and build it; never bend another component into it"]
+      }
+    },
+    {
+      "id": "palette-only",
+      "prompt": "Give me a colour palette from #0F766E. Only colours.",
+      "search": "colour palette",
+      "expect": {
+        "top": [],
+        "answer": ["make_palette gives css and no files, with contrast checked in light and dark"],
+        "skill": ["save the css once and stop; do not run make_brand after it"]
+      }
+    },
+    {
+      "id": "copy-check",
+      "prompt": "Check the PricingToggle file we changed last week.",
+      "search": "pricing toggle",
+      "expect": {
+        "top": ["PricingToggle"],
+        "answer": ["grade_code says the file is a copy and what it did not check"],
+        "skill": ["read the reduced motion and cleanup yourself, then grade the page that uses it"]
+      }
+    },
+    {
+      "id": "not-react",
+      "prompt": "We use Vue. Put our colour, fonts and a like button in it.",
+      "search": "like button",
+      "expect": {
+        "top": ["LikeButton"],
+        "answer": ["porting says how to move the component", "make_brand with stack any gives files for any stack"],
+        "skill": ["keep everything in porting.keep"]
+      }
     }
   ]
 }

@@ -14,11 +14,11 @@ description: >-
 
 # Motion Builder: start here
 
-Motion Builder serves original, single-file React + Tailwind v4 motion components through a hosted MCP server. Your tool copies a component into the user's project; from then on the copy is theirs to change. This plugin includes four small skills and tool-specific MCP setup: Claude Code and Antigravity connect through the plugin; Codex and other tools use the setup from the MCP dialog.
+Motion Builder serves original, single-file React + Tailwind v4 motion components through a hosted MCP server. Your tool copies a component into the user's project; from then on the copy is theirs to change. This plugin includes four small skills and tool-specific MCP setup: Claude Code and Antigravity connect through the plugin; Codex and other tools use the setup from the MCP dialog. This is plugin version 1.0.15. Every server answer names the newest one in `catalog.plugin`. When that is higher, follow the server where the two differ (it serves these skills too, as `skill://` resources), and tell the person once that the Skills tab on the Motion Builder site shows how to update.
 
 ## Core rules
 
-The server sends these same seven lines to every connected tool, word for word. The skills never change them; they add what the lines leave out.
+The server sends these same seven lines to every connected tool, word for word. The skills only add what they leave out.
 
 1. Use only these tools, never a local mb command.
 2. Read get_component before you code: never guess a prop name.
@@ -33,6 +33,7 @@ The server sends these same seven lines to every connected tool, word for word. 
 | Job | Skill | Tools |
 | --- | --- | --- |
 | Find the right parts for a screen or one effect | motion-builder-pick | `plan_section`, `list_components`, `get_component` |
+| A background made for the page, a video, an app demo or a moving logo | motion-builder-pick | `make_surface`, `make_motion` |
 | Put the user's colours, type and logo on them | motion-builder-brand | `make_brand`, `make_palette`, `check_brand` |
 | Copy, change, update and check a copy | motion-builder-own | `get_component` with `includeSource`, `grade_code` |
 
@@ -44,9 +45,10 @@ Offer once to add the Motion Builder block to the project's `AGENTS.md` (and, wh
 
 ## What it cannot do
 
-- It serves React + Tailwind components only; for another stack, port one with `get_component` and its `porting` answer.
+- Components are React + Tailwind; for another stack, port one with `get_component` and its `porting` answer. Brand files also come with no framework.
+- It returns no video file: `make_motion` gives a link the person opens to save the MP4.
 - It never checks how a page looks in a browser: `grade_code` reads code only.
-- When `list_components` says the match is weak or none, nothing in the catalogue fits: say so and build that part yourself.
+- When `list_components` says the match is none, or weak and the first item does not do the job, nothing in the catalogue fits: say so and build that part yourself.
 
 ## When the server refuses
 
@@ -55,8 +57,10 @@ Offer once to add the Motion Builder block to the project's `AGENTS.md` (and, wh
 | No token, the token has ended (tokens work 90 days), or it is not valid any more | Make a new token in the MCP dialog on the Motion Builder site and set it in your tool's MCP setup. |
 | Access is not turned on | TAIMO approves each person; they can ask in the MCP dialog. |
 | The daily limit is reached | When it resets (the message says); after the code limit, search and props still work. |
+| Too many calls at once | Nothing to tell: wait the seconds it says, then go on with fewer calls. |
+| The service, or one tool, is off | It is off for now and their token is fine; carry on without it. |
 
-Never retry a refused call, and never ask the user to paste their token into the chat.
+Never retry any other refused call, and never ask the user to paste their token into the chat.
 
 ## Licence and reporting
 

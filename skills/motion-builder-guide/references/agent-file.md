@@ -24,6 +24,8 @@ Any other tool that reads `AGENTS.md` gets the rules the same way. If a tool rea
 <!-- motion-builder:start -->
 ## Motion Builder (hosted MCP)
 
+Is there a `DESIGN.md` in the project root? Read it before any screen and keep to it: it holds the brand's idea, voice and decisions. Write new decisions into it.
+
 When you add or change Motion Builder components, use the motion-builder MCP server and keep these rules:
 
 1. Use only these tools, never a local mb command.

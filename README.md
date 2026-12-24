@@ -8,11 +8,11 @@ This package includes four small skills and tool-specific setup for the hosted M
 | --- | --- |
 | MCP setup | Claude Code and Antigravity connect through the plugin. Codex uses the setup from the MCP dialog, and other tools configure MCP separately. Your tool keeps the token; it is never written in these files. |
 | `skills/motion-builder-guide` | Start here: the seven core rules, which skill does what, what Motion Builder cannot do, and what to do when the server refuses. |
-| `skills/motion-builder-pick` | Plans a screen or finds one effect, and reads the real props. |
-| `skills/motion-builder-brand` | Puts your colours, type and logo on the components. |
+| `skills/motion-builder-pick` | Plans a screen or finds one effect, and reads the real props. Makes a background in your colour, and writes a promo video, app demo or logo animation as a link you open to save the MP4. |
+| `skills/motion-builder-brand` | Makes your palette, type, logo mark and sounds, and puts them on the components. |
 | `skills/motion-builder-own` | Copies a component, changes it safely, updates an edited copy without losing your changes, and checks the result. |
 | `rules/AGENTS.md` | The same seven rules, always on in Antigravity. |
-| `evals/evals.json` | Five real requests the skills are checked against. |
+| `evals/evals.json` | Fourteen real requests, in English and Khmer, the skills are checked against. |
 
 Your tool loads a skill when your request fits its description. The server sends the seven core rules to every connected tool as well, so the rules hold even before a skill loads.
 
@@ -35,6 +35,17 @@ The plugin is published at [github.com/sumtaimo/motion-builder-plugin](https://g
 No GitHub access? On the Skills tab of the site, open "Motion Builder for your app" and download the same plugin as a ZIP (signed in). Unzip it into a folder you keep, for example `~/.motion-builder/`, and use that folder path in the commands above.
 
 Then ask your tool: "Use Motion Builder to list components for a pricing page."
+
+## Update an older plugin
+
+The server is always the newest, so the tools and their answers need nothing from you. The four skills are files on your computer: update them when your tool says a newer plugin is out. Your token stays.
+
+| Tool | Command |
+| --- | --- |
+| Claude Code | `claude plugin marketplace update taimo`, then `claude plugin update motion-builder@taimo`, then start it again. To have this done for you: `/plugin`, Marketplaces, `taimo`, turn on auto-update. |
+| Codex | `codex plugin marketplace upgrade taimo`, then start a new session. |
+| Antigravity | Run the install command again. If it says the plugin is already there, remove it first. |
+| ZIP or other tools | Download the ZIP again from the Skills tab and copy the four folders over the old ones. |
 
 ## Keep the rules in your project (Claude Code and Codex)
 

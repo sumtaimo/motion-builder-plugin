@@ -3,12 +3,13 @@ name: motion-builder-brand
 description: >-
   Puts the user's brand on Motion Builder components through the hosted
   motion-builder MCP server: colours, type pairing, a logo mark and sound,
-  written once as files the components read. Use when the user asks to make
-  Motion Builder components follow their brand colour, theme, fonts or logo,
-  or to check that a page keeps to the brand, also when the request is
-  written in Khmer. Do NOT use to pick components (motion-builder-pick) or to
-  edit a copy's code (motion-builder-own), or when the motion-builder server
-  is not connected.
+  written once as files the components read. Use when the user asks for a
+  colour palette, a theme, fonts (Khmer too), a logo mark or button sounds,
+  wants Motion Builder components to follow their brand, or asks to check
+  that a page keeps to it, also when the request is written in Khmer.
+  Do NOT use for a moving logo, a video or a background (motion-builder-pick)
+  or to edit a copy's code (motion-builder-own), or when the motion-builder
+  server is not connected.
 ---
 
 # Put the brand on
@@ -19,16 +20,22 @@ Follow the core rules in motion-builder-guide; the server sends them too.
 
 | Need | Call | Do with the answer |
 | --- | --- | --- |
-| Everything at once | `make_brand` once | Write each of its `files` at its path. Do not call the single tools below as well. |
-| Colours only | `make_palette` | Write its CSS file; components with `theme.token` true follow `--mb-accent` from it. |
-| Type, mark, surface, sound or motion only | `make_type`, `make_mark`, `make_surface`, `make_sound`, `make_motion` | Write the file each returns, at its path. |
-| Check | `check_brand` on every file you wrote or changed | Fix what it reports. |
+| Everything at once | `make_brand` once, with `style` for a ready one (`options.style` lists them) | Write each of its `files` at its path. Do not call the single tools below as well. |
+| Colours only | `make_palette` | Save its `css` in one stylesheet, once; components with `theme.token` true follow `--mb-accent` from it. Its `next` offers `make_brand`: skip that when they asked for colours only. |
+| Type, mark, sound or web motion only | `make_type`, `make_mark`, `make_sound` (`set: true` for all sounds), `make_motion` with `feel` | Write each of its `files`. |
+| Check | `check_brand` on the pages and styles you wrote, not on Motion Builder copies | Fix every error. |
 
 ## Keep in mind
 
 - A component with `theme.token` false takes the brand through the props `theme.props` names: pass the colour there, never edit its code for colour alone.
-- Use the user's own brand values when they gave them (a Tailwind theme, a hex colour, a font); never invent a brand colour.
+- Use the user's own brand values when they gave them (a Tailwind theme, a hex colour, a font); never invent a brand colour. A colour must be hex: turn a name such as "navy" into hex first.
+- To change one thing later, send the `recipe` back with only that. Parts tuned alone go into `make_brand` as their recipe.
+- `make_mark` draws Latin letters and digits. For Khmer letters, or their own logo picture, send the person to the Logo mark tool in the Editor on the Motion Builder site.
 - These tools start switched off for some accounts. If one is missing from the tool list, say so and pass the colour through props instead.
+
+## Keep the idea
+
+A brand is more than its colours. `plan_section` hands over `DESIGN.md` with a screen: the one idea of this business, where it goes on, its voice, and what the person decided. If the project has one, read it first and do not start a new brand. If not, save it, write its open lines from what the person told you, and add each new decision. Every screen lets the idea do something new; the first page people see is the loud one.
 
 ## Report
 

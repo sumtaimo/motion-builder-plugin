@@ -19,23 +19,25 @@ Follow the core rules in motion-builder-guide; the server sends them too.
 ## Copy
 
 1. `get_component` with `includeSource: true`, one component per call.
-2. Save `file.code` at `file.path`, import its default export, and do each of its `afterCopy` lines, in order. Fetch each part it names the same way.
+2. Save `file.code` at `file.path`, and every file in `partFiles` at its own `path`: they are the parts it imports. Never write over one the user already edited. Import its default export, and do each of its `afterCopy` lines, in order. A part that did not fit is named there; fetch it the same way.
 3. Keep `'use client'` in Next.js. Not React? Port it with the `porting` answer of `get_component`, keeping everything in `porting.keep`.
 
 ## Make it fit
 
 Change the copy tier by tier, as [references/copy-and-own.md](references/copy-and-own.md) shows with wrong and right code:
 
-- **Tier 1:** props and brand tokens.
+- **Tier 1:** props and brand tokens. For a page in Khmer or another language, pass every word through props; `notes` names the few words with no prop, to change in the copy (tier 2).
 - **Tier 2:** edit the file freely in the project.
 - **Tier 3, always kept:** the copyright line, reduced motion, cleanup on unmount, one WebGL component on a screen.
 
-## Update a copy the user edited
+## Update an old copy
 
-Fetch the new version, compare it with their copy, and merge the new lines by hand. Never overwrite their edits; if a change of theirs and a new line clash, ask which to keep.
+`get_component` answers with `yourCopy` when the person last took an older version: what changed, and how far behind it is. To check a whole project, send the names of the copies in it as `names`, up to 10 a call. Tell the person what changed and update only on their yes.
+
+A copy nobody edited can be replaced. For one the user edited: fetch the new version, compare it with their copy, and merge the new lines by hand. Never overwrite their edits; if a change of theirs and a new line clash, ask which to keep.
 
 ## Check
 
-Run `grade_code` on each finished file, with its imports, and fix every error. `coverage: true` says what it checked; it reads code only, so it is never a browser check.
+Run `grade_code` on each page that uses a copy, with its imports, and fix every error. On a copy itself it answers `status: "copy"`: it checks the first line, reduced motion and cleanup, not your own edits, so read those yourself against `porting.keep`. `coverage: true` says what it checked; it reads code only, so it is never a browser check.
 
 Say what you added, what you changed in each copy, and what you could not check.
