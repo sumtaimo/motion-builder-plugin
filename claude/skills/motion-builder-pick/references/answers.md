@@ -52,11 +52,11 @@ The fields the hosted tools return, and what to do with each. Read the one you n
 - `quota`: calls and code downloads left today, and `resetAt`.
 - `file` (with `includeSource`): `path` and `code`. The first line is the licence line; keep it.
 - `partFiles` (with `includeSource`): the parts it imports, each with its own `path` and `code`. Save them all; they do not count toward the daily limit.
-- `afterCopy` (with `includeSource`): the steps right after saving the file: which packages it needs, which parts to fetch, and the copy-and-own reminder. Do each one.
+- `afterCopy` (with `includeSource`): the steps right after saving the file: which packages it needs, which parts to fetch, and the copy-and-own reminder. Ask before you add a package.
 
 ## make_brand, make_palette and the other make tools
 
-- `files`: path and content of each file. Write them as they are. `imports` and `usage`: how to load them.
+- `files`: path and content of each file. Look through them, then save them unchanged. `imports` and `usage`: how to load them.
 - `options`: every choice the tool takes. `knobs` in it names the numbers with their range, such as `bounce 0..0.5`; send one by its name.
 - `recipe`: send it back to the same tool with only what should change. `make_brand` takes the recipes of the other tools too (`options.recipes` says under which name), so a part made alone stays as it was; the `next` of each tool is written that way.
 - `make_palette` has no `files`: save its `css` in one stylesheet, once. `failing`, inside each of `themes`, lists any pair that misses AA.

@@ -6,7 +6,7 @@ So that every session and every AI tool in the project follows the same Motion B
 
 - Ask the person once before the first add. After that, keep it up to date without asking.
 - If the two marker lines are already in the file, replace only what is between them. Never change, reorder or remove anything else in the file.
-- Keep the block as it is: it is short on purpose, and the server sends the same seven rules.
+- Keep the block as it is: it is short on purpose, and holds the same seven rules as the guide skill.
 
 ## Which file
 
