@@ -1,6 +1,6 @@
 # Motion Builder by TAIMO
 
-Four small skills and the hosted Motion Builder MCP server. They help Claude pick motion components for a screen, apply your brand, copy and change a component safely, and check the result.
+Five small skills and the hosted Motion Builder MCP server. They help Claude pick motion components for a screen, apply your brand, make a short video, copy and change a component safely, and check the result.
 
 ## What you need
 

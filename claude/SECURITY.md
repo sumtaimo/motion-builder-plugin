@@ -8,7 +8,7 @@ TAIMO replies within **3 working days**, says what will be done, and tells you w
 
 ## What is in scope
 
-- The four skills in this repository.
+- The five skills in this repository.
 - The hosted Motion Builder MCP server at `https://motion-builder.pages.dev/api/mcp`, and the website's sign-in and token pages.
 
 ## How the plugin is built to stay safe

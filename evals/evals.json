@@ -60,8 +60,8 @@
       "expect": {
         "top": [],
         "match": "none",
-        "names": "make_motion",
-        "answer": ["the fallback names make_motion with a scene", "the answer has a link and says what the person does with it"],
+        "names": "make_video",
+        "answer": ["the fallback names make_video with a template", "the answer has a link and says what the person does with it"],
         "skill": ["say it is a link to open and save as MP4, not a finished file", "never invent a price or a review"]
       }
     },
@@ -196,6 +196,56 @@
         ],
         "skill": [
           "say that it is no pass, run check_brand, and mend what look.seen lists, three rounds at most"
+        ]
+      }
+    },
+    {
+      "id": "clinic-app",
+      "prompt": "Make a management app for my clinic. We are two doctors and open from 7:00 to 18:00.",
+      "search": "clinic management app",
+      "app": "app",
+      "expect": {
+        "top": [],
+        "names": "plan_section",
+        "answer": [
+          "plan_section answers match app: what it is, what its rules hold, what is never allowed in the trade, and the calls that bring it",
+          "the last files come with prove"
+        ],
+        "skill": [
+          "make every call in next, keep the files as they are, write only theirs.ts",
+          "do every step of the proof, then say what the app does not hold yet and that the records stay in one browser"
+        ]
+      }
+    },
+    {
+      "id": "payroll-screen",
+      "prompt": "Add a payroll screen to our office app.",
+      "search": "payroll screen",
+      "app": "piece",
+      "expect": {
+        "top": [],
+        "names": "payroll",
+        "answer": [
+          "plan_section answers match piece: one finished screen with the files it stands on"
+        ],
+        "skill": [
+          "their menu and routes stay; put the line in piece.use in their page"
+        ]
+      }
+    },
+    {
+      "id": "own-way-app",
+      "prompt": "How do I build an app for a school?",
+      "search": "how to build an app for a school",
+      "app": "method",
+      "expect": {
+        "top": [],
+        "names": "plan_section",
+        "answer": [
+          "plan_section answers match method: the order of work, what must stay true, and where a running start is"
+        ],
+        "skill": [
+          "follow the order of work in their own stack, with a test for each line of never"
         ]
       }
     }
