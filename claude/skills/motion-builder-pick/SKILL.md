@@ -61,6 +61,7 @@ A whole video of several scenes is motion-builder-video's, with `make_video`. No
 
 ## Keep in mind
 
-- Fetch code only for parts you will use: each code download counts against the daily limit (`quota` in every `get_component` answer).
+- Fetch code only for parts you will use: each code download counts against the daily code limit (`quota` in every `get_component` answer).
+- One design family a screen: an answer's `family` is `crisp` (screens people work in), `editorial` (pages that sell or tell), `tactile` or `kinetic`; `screen.family` sets it and `list_components` takes `family`. A part marked with another one: one tactile object at most, play only where the person wants it. In a `product`, `includedParts` is what a whole app really brings; `compatibleAddOns` are not in it, so never say they are. `grade_code` warns `family-clash` and `rebuilt-part`; keep what the person asked for.
 - `webgl: true` marks a WebGL component; keep at most one on a screen, and pick a plain background for the rest. Once the screen has one, call `list_components` with `webgl: false` so the list leaves the others out.
 - A field you are not sure about is in [references/answers.md](references/answers.md). In your report, say which parts you picked for which job, and which you will build yourself because nothing fits.

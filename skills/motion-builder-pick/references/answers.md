@@ -49,7 +49,7 @@ The fields the hosted tools return, and what to do with each. Read only the one 
 - `yourCopy`: the person last took an older version. `changed` says what is new; offer the update as motion-builder-own says. No `yourCopy`: theirs is current, or they have not taken it.
 - `renamedFrom`: the name you asked for is old. Use the new `name` in imports and file names.
 - `porting`: how to move the React file to another stack, and the `keep` list that must still hold after the port.
-- `quota`: calls and code downloads left today, and `resetAt`.
+- `quota`: calls and code downloads left today, and `resetAt`. A plan's month or pass calls count apart.
 - `file` (with `includeSource`): `path` and `code`. The first line is the licence line; keep it.
 - `partFiles` (with `includeSource`): the parts it imports, each with its own `path` and `code`. Save them all; they do not count toward the daily limit.
 - `afterCopy` (with `includeSource`): the steps right after saving the file: which packages it needs, which parts to fetch, and the copy-and-own reminder. Ask before you add a package.

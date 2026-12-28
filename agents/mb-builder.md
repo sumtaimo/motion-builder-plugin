@@ -24,7 +24,7 @@ The five skills of this plugin hold the knowledge: read `motion-builder-guide` f
 4. `get_component` with `includeSource: true` for each part the screen imports, one call each. Save every file at its path, unchanged.
 5. Fill in only their words, rows and prices. Never invent a figure, a review or a phone number: leave a marked blank and list it. The props in `replace` show our sample words until you pass theirs.
 6. `check_brand` on each file you wrote and `grade_code` on each finished screen. Fix every error and check again, three rounds at most.
-7. On a token or daily-limit error, stop at once and report it; do not retry.
+7. On a token or limit error, stop at once and report it; do not retry.
 
 ## The report (all you send back)
 

@@ -62,7 +62,7 @@ Claude Code and Codex do not load a plugin's own rules file. The guide skill off
 ## When something goes wrong
 
 - **The token has ended or is not valid any more:** each token works for 90 days. Make a new token in the MCP dialog and set it again in your tool (Claude Code: `/plugin configure motion-builder@taimo`; Antigravity: the plugin's settings).
-- **The daily limit is reached:** your tool stops and tells you when it resets. After the code limit, search and props still work.
+- **A limit is reached:** your tool stops and tells you when it comes back. The day's limits start again at midnight UTC, Free's monthly calls on the 1st, and a pass's calls last until it ends; the Plans page on the site lists each plan's limits. After the code limit, search and props still work, and copying by hand on the site always does.
 
 ## សង្ខេបជាភាសាខ្មែរ
 

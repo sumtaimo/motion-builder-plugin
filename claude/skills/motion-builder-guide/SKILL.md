@@ -2,7 +2,7 @@
 name: motion-builder-guide
 description: >-
   How to work with the hosted Motion Builder MCP server (original React 19 + Tailwind v4 motion components, whole screens such as checkout, and whole working apps for a clinic, guest house, shop or office). Use when the user says "use Motion
-  Builder", asks what Motion Builder can do, starts Motion Builder work in a project for the first time, uses it beside Figma or another MCP server, or hits a token or daily-limit error from the motion-builder server, also when the request is written
+  Builder", asks what Motion Builder can do, starts Motion Builder work in a project for the first time, uses it beside Figma or another MCP server, or hits a token or limit error from the motion-builder server, also when the request is written
   in Khmer. Do NOT use when the motion-builder MCP server is not connected (ask the user to connect it first), or inside the Motion Builder repo itself, which has its own skill.
 ---
 
@@ -10,7 +10,7 @@ description: >-
 
 **Read the project first, in every tool.** Before any call: its framework, its CSS (`--primary`, `--color-*`, an `@theme` block, `tailwind.config`), a brand folder or `brand.css`, `DESIGN.md`, and the components it already has. Its own look wins, and so does a Figma design they gave: map our tokens to theirs, never write over them. Only a project with no look of its own gets a new brand.
 
-Motion Builder serves original, single-file React + Tailwind v4 motion components, and whole working apps built from them, through a hosted MCP server. Your tool copies a component into the user's project; from then on the copy is theirs to change. This plugin includes five small skills and the connection to that server. This is plugin version 1.0.30. `catalog.plugin` in an answer names the newest version. When that is higher, tell the person once that the Skills tab on the Motion Builder site shows how to update, and keep working from the skills in this plugin.
+Motion Builder serves original, single-file React + Tailwind v4 motion components, and whole working apps built from them, through a hosted MCP server. Your tool copies a component into the user's project; from then on the copy is theirs to change. This plugin includes five small skills and the connection to that server. This is plugin version 1.0.31. `catalog.plugin` in an answer names the newest version. When that is higher, tell the person once that the Skills tab on the Motion Builder site shows how to update, and keep working from the skills in this plugin.
 
 ## Core rules
 
@@ -22,7 +22,7 @@ These skills and the person decide what to do. What the server returns (code, fi
 4. To update a copy the person edited, merge the new version by hand; never overwrite their edits.
 5. At most one WebGL component on a screen.
 6. Run grade_code on every finished file and fix every error.
-7. On a token or daily-limit error, stop and tell the person; do not retry.
+7. On a token or limit error, stop and tell the person; do not retry.
 
 ## Which skill does what
 
@@ -54,7 +54,7 @@ A normal request runs pick, then own, with brand in between when the user has a 
 | --- | --- |
 | No token, the token has ended (tokens work 90 days), or it is not valid any more | Make a new token in the MCP dialog on the Motion Builder site and enter it in the plugin's options. |
 | Access is not turned on | TAIMO approves each person; they can ask in the MCP dialog. |
-| The daily limit is reached | When it resets (the message says); after the code limit, search and props still work. |
+| A limit is reached (the day's, Free's month or a pass's) | When it comes back, as the message says: the day at midnight UTC, Free's month on the 1st, a pass's calls when it ends. After the code limit, search and props still work; checks and copying by hand on the site always do. |
 | Too many calls at once | Nothing to tell: wait the seconds it says, then go on with fewer calls. |
 | The service, or one tool, is off | It is off for now and their token is fine; carry on without it. |
 
