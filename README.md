@@ -20,7 +20,7 @@ Your tool loads a skill when your request fits its description. The server sends
 
 ## Before you install
 
-1. Sign in on the Motion Builder site and ask for MCP access in the MCP dialog. TAIMO approves each person.
+1. Sign in on the Motion Builder site and ask for MCP access in the MCP dialog. We approve each person.
 2. In the same dialog, make a token and copy it. It is shown once.
 
 ## Install in your tool

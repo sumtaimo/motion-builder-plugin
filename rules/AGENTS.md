@@ -10,7 +10,7 @@ When you add or change Motion Builder components, use the motion-builder MCP ser
 3. The copy belongs to the person: try props and brand tokens first, then edit the file freely, keeping its copyright line, reduced motion and cleanup on unmount.
 4. To update a copy the person edited, merge the new version by hand; never overwrite their edits.
 5. At most one WebGL component on a screen.
-6. Run grade_code on every finished file and fix every error.
+6. Done means grade_code passes every finished file: fix every error.
 7. On a token or limit error, stop and tell the person; do not retry.
 
 More detail: the motion-builder-guide skill in this plugin.

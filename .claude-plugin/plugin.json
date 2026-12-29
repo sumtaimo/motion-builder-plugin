@@ -1,8 +1,8 @@
 {
   "name": "motion-builder",
-  "displayName": "Motion Builder by TAIMO",
-  "version": "1.0.31",
-  "description": "Five skills and the hosted Motion Builder MCP server: get a whole working app for a business, pick motion components for a screen, apply your brand, make a background or a video project, copy and change a component safely, and check the result.",  "author": { "name": "TAIMO" },
+  "displayName": "Motion Builder",
+  "version": "1.0.32",
+  "description": "Five skills and the hosted Motion Builder MCP server: get a whole working app for a business, pick motion components for a screen, apply your brand, make a background or a video project, copy and change a component safely, and check the result.",  "author": { "name": "Motion Builder" },
   "homepage": "https://motion-builder.pages.dev",
   "repository": "https://github.com/sumtaimo/motion-builder-plugin",
   "icon": "assets/logo.png",
