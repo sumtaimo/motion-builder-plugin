@@ -39,7 +39,7 @@ The fields the hosted tools return, and what to do with each. Read only the one 
 - `onlyWhen`, on a prop: it does something only when the other prop it names has that value.
 - `exampleProps` and `presets`: values that look right as they are. Start from one and change what the app needs.
 - `variants`: two or three looks of the same item. Pick one first and pass its `sets` as they are; a prop in its `styleProps` works only in the styles that list it. `list_components` shows the style names as `variants`.
-- `pairsWith`: up to four items that sit next to it on a screen (never a second WebGL item). `preview`: its page on the Motion Builder site; give the link to the person so they can see it move before you copy it.
+- `pairsWith`: up to four items that sit next to it on a screen (never a second WebGL item). `preview`: its page on the site, for the person to see it move. Never open it yourself.
 - `theme`: `token: true` means it follows `--mb-accent` (from `make_palette` or `make_brand`); otherwise pass the colours through the props `theme.props` names.
 - `theme.page`: the item is dark or light by default; pass the `theme` it names when your page is the other.
 - `webgl: true`: it draws with WebGL. Keep at most one such component on a screen.

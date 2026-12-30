@@ -10,7 +10,7 @@ This package includes five small skills, one builder agent for Claude Code, and 
 | `skills/motion-builder-guide` | Start here: the seven core rules, which skill does what, what Motion Builder cannot do, and what to do when the server refuses. |
 | `skills/motion-builder-pick` | Brings a whole working app for a business (clinic, guest house, school, café, office, a team's work tracker and more) with its rules, plans a screen or finds one effect, and reads the real props. Makes a background in your colour, and writes one clip (a moving logo, taps on your app) as a link you open to save the MP4. |
 | `skills/motion-builder-brand` | Makes your palette, type, logo mark and sounds, and puts them on the components. |
-| `skills/motion-builder-video` | Makes a video project (explainer, promo, logo reveal, social short, app demo) as a folder with tracks, layers, captions in Khmer and English and sound, and a link you open in the Editor to save the MP4. |
+| `skills/motion-builder-video` | Makes a video project (explainer, promo, logo reveal, social short, app demo) as a folder with tracks, layers, captions in Khmer and English and sound, and a link you open in the Editor to save the MP4. Designs its own motion (layers on keys with easing, a camera) and product demos over a screen recording. |
 | `skills/motion-builder-own` | Copies a component, changes it safely, updates an edited copy without losing your changes, and checks the result. |
 | `agents/mb-builder` | Claude Code only: builds a page, a screen or an app with the whole chain in its own context and sends back the files it wrote, the check results and what it could not check. Other tools use the skills. |
 | `rules/AGENTS.md` | The same seven rules, always on in Antigravity. |

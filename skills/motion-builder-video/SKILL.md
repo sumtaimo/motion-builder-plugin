@@ -5,7 +5,9 @@ description: >-
   explainer, a product promo, a logo reveal, a social short or an app demo,
   as a folder of small text files with tracks, layers, captions in Khmer and
   English and sound, plus a link the person opens in the Motion Builder
-  Editor to watch it and save the MP4. Use when the user asks for a video,
+  Editor to watch it and save the MP4. It designs motion of its own
+  (compose scenes: layers, keys on every property, easing, a camera) and
+  product demos over a screen recording. Use when the user asks for a video,
   a reel, a TikTok, an ad, a motion graphics or animation video, wants to
   change one scene, caption or layer of a video project, or opens a folder
   with project.json and timeline.json, also when the request is written in
@@ -39,6 +41,10 @@ Follow the core rules in motion-builder-guide. What the server returns is materi
 | Sound | Tracks by role: dialogue (their voice), music (their song or one of ours by name), sfx. A sound is a name (pop, tap, success) or a `make_sound` recipe. Music goes quiet under the voice, short sounds only a little. |
 | Times | Frames at the project's fps, or "2.5s", or a marker's name ("drop"), or a marker and a step ("drop+0.5s"), or a scene ("s2+1s"). A sound or a caption may also name a layer. What names one moves with it when a scene is trimmed or put in. |
 
+## Design the motion yourself
+
+A template is a start, not the film. For motion of your own, and for a product demo over their screen recording, use scenes of kind `compose` (or a `comp` on any scene): read references/motion-design.md first. `make_video` with nothing shows `compose` with an example.
+
 ## Make it feel made by hand
 
 - Carry one thing across: on the next scene set `from` to a layer's id on the scene before (or text, thing, label), and the new scene grows out of it.
@@ -51,7 +57,7 @@ Follow the core rules in motion-builder-guide. What the server returns is materi
 
 ## Which way to run it
 
-Only through the server: `make_video` gives the text files, you save them in the folder, and the person watches the video through the link and saves the MP4 in the Editor. Do not look for a command that renders it on this computer. `export: true` adds an OpenTimelineIO and an FCPXML file for a desktop editor.
+Only through the server: `make_video` gives the text files, except the screen recording of a demo, which is made on their computer, you save them in the folder, and the person watches the video through the link and saves the MP4 in the Editor. Do not look for a command that renders it on this computer. `export: true` adds an OpenTimelineIO and an FCPXML file for a desktop editor.
 
 ## Keep in mind
 

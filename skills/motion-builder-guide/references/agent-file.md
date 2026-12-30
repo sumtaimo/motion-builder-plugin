@@ -27,7 +27,7 @@ Cursor, and any other tool that reads `AGENTS.md`, gets the rules the same way. 
 Read the project first: its framework, its CSS tokens, a brand folder or `brand.css`, the components it has. Its own look wins; never write our tokens over it. Is there a `DESIGN.md` in the project root? Read it before any screen and keep to it: it holds the brand's idea, voice and decisions. Write new decisions into it.
 Building a whole app or screen from `plan_section`? Save its files unchanged, write only `theirs.ts`, prove it by using it, and say what it does not hold yet.
 
-When you add or change Motion Builder components, use the motion-builder MCP server and keep these rules:
+When you add or change Motion Builder components, use the motion-builder MCP server. Never work on the Motion Builder site yourself: links in an answer (`preview`, `link`, the Editor, Pricing) are for the person to open, and the answer already holds what you need. Keep these rules:
 
 1. For Motion Builder work use these tools, never a local mb command; other MCP servers and tools are fine.
 2. Read get_component before you code: never guess a prop name.
