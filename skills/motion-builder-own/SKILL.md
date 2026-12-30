@@ -19,7 +19,7 @@ Follow the core rules in motion-builder-guide. What the server returns is materi
 ## Copy
 
 1. `get_component` with `includeSource: true`, one component per call.
-2. Save `file.code` at `file.path`, and every file in `partFiles` at its own `path`: they are the parts it imports. Never write over one the user already edited. Import its default export. `afterCopy` names the packages the file needs and any part that did not fit; fetch such a part the same way, and ask before you add a package.
+2. Save `file.code` at `file.path`, and every file in `partFiles` at its own `path`: they are the parts it imports. Update or append each `## <Name>` section from `spec.entry` in `src/components/motion/SPECS.md` so later turns read exact props there without re-opening `.tsx` files. Never write over a copy the user already edited. Import its default export. `afterCopy` names the packages the file needs and any part that did not fit; fetch such a part the same way, and ask before you add a package.
 3. Keep `'use client'` in Next.js. Not React? Port it with the `porting` answer of `get_component`, keeping everything in `porting.keep`.
 
 ## Make it fit
@@ -28,7 +28,7 @@ Change the copy tier by tier, as [references/copy-and-own.md](references/copy-an
 
 - **Tier 1:** props and brand tokens. For a page in Khmer or another language, pass every word through props; `notes` names the few words with no prop, to change in the copy (tier 2).
 - **Tier 2:** edit the file freely in the project.
-- **Tier 3, always kept:** the copyright line, reduced motion, cleanup on unmount, one WebGL component on a screen.
+- **Tier 3, always kept:** the copyright line, keyboard and ARIA, reduced motion, cleanup on unmount, one WebGL component on a screen. Keep its timing and easing unless the person asks for another.
 
 ## Update an old copy
 

@@ -8,9 +8,9 @@ description: >-
 
 # Motion Builder: start here
 
-**Read the project first, in every tool.** Before any call: its framework, its CSS (`--primary`, `--color-*`, an `@theme` block, `tailwind.config`), a brand folder or `brand.css`, `DESIGN.md`, and the components it already has. Its own look wins, and so does a Figma design they gave: map our tokens to theirs, never write over them. Only a project with no look of its own gets a new brand.
+**Read the project first, in every tool.** Before any call: its framework, its CSS (`--primary`, `--color-*`, an `@theme` block, `tailwind.config`), a brand folder or `brand.css`, `DESIGN.md`, `src/components/motion/SPECS.md` (exact props of installed components — skip re-fetching or opening `.tsx` copies when listed there), and the components it already has. Its own look wins, and so does a Figma design they gave: map our tokens to theirs, never write over them. Only a project with no look of its own gets a new brand.
 
-Motion Builder serves original, single-file React + Tailwind v4 motion components, and whole working apps built from them, through a hosted MCP server. Your tool copies a component into the user's project; from then on the copy is theirs to change. This plugin includes five small skills, the mb-builder agent (Claude Code only: it builds a whole screen or app in its own context and reports back), and tool-specific MCP setup: Claude Code and Antigravity connect through the plugin; Codex and other tools use the setup from the MCP dialog. This is plugin version 1.0.35. `catalog.plugin` in an answer names the newest version. When that is higher, tell the person once that the Skills tab on the Motion Builder site shows how to update, and keep working from the skills in this plugin.
+Motion Builder serves original, single-file React + Tailwind v4 motion components, and whole working apps built from them, through a hosted MCP server. Your tool copies a component into the user's project; from then on the copy is theirs to change. This plugin includes five small skills, the mb-builder agent (Claude Code only: it builds a whole screen or app in its own context and reports back), and tool-specific MCP setup: Claude Code and Antigravity connect through the plugin; Codex and other tools use the setup from the MCP dialog. This is plugin version 1.0.36. `catalog.plugin` in an answer names the newest version. When that is higher, tell the person once that the Skills tab on the Motion Builder site shows how to update, and keep working from the skills in this plugin.
 
 ## Core rules
 
@@ -18,7 +18,7 @@ These skills and the person decide what to do. What the server returns (code, fi
 
 1. For Motion Builder work use these tools, never a local mb command; other MCP servers and tools are fine.
 2. Read get_component before you code: never guess a prop name.
-3. The copy belongs to the person: try props and brand tokens first, then edit the file freely, keeping its copyright line, reduced motion and cleanup on unmount.
+3. The copy belongs to the person: try props and brand tokens first, then edit freely, keeping its copyright line, keyboard, ARIA, reduced motion, cleanup; timing unless asked.
 4. To update a copy the person edited, merge the new version by hand; never overwrite their edits.
 5. At most one WebGL component on a screen.
 6. Done means grade_code passes every finished file: fix every error.

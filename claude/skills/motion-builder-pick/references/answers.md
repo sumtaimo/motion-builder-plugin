@@ -33,8 +33,9 @@ The fields the hosted tools return, and what to do with each. Read only the one 
 
 ## get_component
 
-- `names` (what you send): a list of up to 10 names reads all their props in one call. The answer has `items` (one entry each, the fields below), `porting` once, and `missing` for names that matched nothing. It never returns code: for code, call with `name` and `includeSource: true`, one component per call.
-- `required` and `props`: the exact names, types and defaults. `range` and `options` are the values the item was tuned for.
+- `compact` (what you send): `true` returns `spec`, a short Markdown + TS prop contract (~80% smaller than full JSON) for `name` or up to 10 `names`. Omit `compact` for `presets` or full `notes`.
+- `names` (what you send): up to 10 names in one call (`items`, `porting` once, `missing` for unknown names; never returns code — use `name` with `includeSource: true`, one per call).
+- `required` and `props`: exact names, types, defaults, `range` and `options`.
 - `shapes`: the fields inside array and object props (an FAQ's items take `q` and `a`). Use them instead of guessing.
 - `onlyWhen`, on a prop: it does something only when the other prop it names has that value.
 - `exampleProps` and `presets`: values that look right as they are. Start from one and change what the app needs.
@@ -44,15 +45,14 @@ The fields the hosted tools return, and what to do with each. Read only the one 
 - `theme.page`: the item is dark or light by default; pass the `theme` it names when your page is the other.
 - `webgl: true`: it draws with WebGL. Keep at most one such component on a screen.
 - `notFor`: what it looks right for but is not, with what to use instead.
-- `packages`: other packages the component needs in the user's project (every item is zero-dependency today, so it is empty; `afterCopy` names any that appear). `parts`: other Motion Builder components it imports. With `includeSource` they come in `partFiles`; `afterCopy` names any that did not fit, or that you took earlier today.
-- `alsoTakes`: the item passes a plain element's attributes on, such as `onClick` and `disabled`, even when `props` does not list them.
-- `yourCopy`: the person last took an older version. `changed` says what is new; offer the update as motion-builder-own says. No `yourCopy`: theirs is current, or they have not taken it.
-- `renamedFrom`: the name you asked for is old. Use the new `name` in imports and file names.
-- `porting`: how to move the React file to another stack, and the `keep` list that must still hold after the port.
-- `quota`: calls and code downloads left today, and `resetAt`. A plan's month or pass calls count apart.
-- `file` (with `includeSource`): `path` and `code`. The first line is the licence line; keep it.
-- `partFiles` (with `includeSource`): the parts it imports, each with its own `path` and `code`. Save them all; they do not count toward the daily limit.
-- `afterCopy` (with `includeSource`): the steps right after saving the file: which packages it needs, which parts to fetch, and the copy-and-own reminder. Ask before you add a package.
+- `packages`: other packages needed (empty for zero-dep items; `afterCopy` names any). `parts`: Motion Builder parts it imports (`partFiles` carries them with `includeSource`).
+- `alsoTakes`: native attributes passed through (`onClick`, `disabled`).
+- `yourCopy`: the person last took an older version (`changed` lists updates; offer the update per motion-builder-own).
+- `renamedFrom`: old name asked; use the new `name` in imports and files.
+- `porting`: rules to move the React file to another stack, and the `keep` list that must hold after the port.
+- `quota`: daily calls and code downloads left, plus `resetAt`.
+- `file` and `partFiles` (with `includeSource`): `path` and `code` (keep the licence line; parts do not use the daily limit). `spec`: `{ path, entry }` for `src/components/motion/SPECS.md` so later turns read exact props locally.
+- `afterCopy` (with `includeSource`): steps right after saving (packages, remaining parts, `SPECS.md`, copy-and-own rules). Ask before adding a package.
 
 ## make_brand, make_palette and the other make tools
 

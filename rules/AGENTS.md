@@ -7,7 +7,7 @@ When you add or change Motion Builder components, use the motion-builder MCP ser
 
 1. For Motion Builder work use these tools, never a local mb command; other MCP servers and tools are fine.
 2. Read get_component before you code: never guess a prop name.
-3. The copy belongs to the person: try props and brand tokens first, then edit the file freely, keeping its copyright line, reduced motion and cleanup on unmount.
+3. The copy belongs to the person: try props and brand tokens first, then edit freely, keeping its copyright line, keyboard, ARIA, reduced motion, cleanup; timing unless asked.
 4. To update a copy the person edited, merge the new version by hand; never overwrite their edits.
 5. At most one WebGL component on a screen.
 6. Done means grade_code passes every finished file: fix every error.
