@@ -20,7 +20,7 @@ Your tool loads a skill when your request fits its description. The server sends
 
 ## Before you install
 
-1. Sign in on the Motion Builder site and ask for MCP access in the MCP dialog. We approve each person.
+1. Sign in on the Motion Builder site and ask for MCP access in the MCP dialog. It is turned on at once, or after we read the request.
 2. In the same dialog, make a token and copy it. It is shown once.
 
 ## Install in your tool
@@ -62,7 +62,7 @@ Claude Code and Codex do not load a plugin's own rules file. The guide skill off
 ## When something goes wrong
 
 - **The token has ended or is not valid any more:** each token works for 90 days. Make a new token in the MCP dialog and set it again in your tool (Claude Code: `/plugin configure motion-builder@taimo`; Antigravity: the plugin's settings).
-- **A limit is reached:** your tool stops and tells you when it comes back. The day's limits start again at midnight UTC, Free's monthly calls on the 1st, and a pass's calls last until it ends; the Plans page on the site lists each plan's limits. After the code limit, search and props still work, and copying by hand on the site always does.
+- **A limit is reached:** your tool stops and tells you when it comes back. The day's limits start again at midnight UTC, Free's monthly calls on the 1st, and a pass's calls every 30 days from the day it began; the Pricing page on the site lists each plan's limits. After the code limit, search and props still work, and copying by hand on the site always does.
 
 ## សង្ខេបជាភាសាខ្មែរ
 

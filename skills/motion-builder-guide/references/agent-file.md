@@ -17,7 +17,7 @@ Checked against each tool's own documentation (2026-12-17):
 | Codex, Antigravity | Add the block to `AGENTS.md` at the project root; each reads it. |
 | Claude Code | Add the block to `AGENTS.md`. If the project also has a `CLAUDE.md`, Claude Code reads only that one, so add the line `@AGENTS.md` to `CLAUDE.md` unless it is already there. |
 
-Any other tool that reads `AGENTS.md` gets the rules the same way. If a tool reads none of these files, the server's rules still reach it when it connects.
+Cursor, and any other tool that reads `AGENTS.md`, gets the rules the same way. If a tool reads none of these files, the server's rules still reach it when it connects.
 
 ## The block
 

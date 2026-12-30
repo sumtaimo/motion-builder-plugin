@@ -4,7 +4,7 @@ Five small skills and the hosted Motion Builder MCP server. They help Claude pic
 
 ## What you need
 
-- An account on [motion-builder.pages.dev](https://motion-builder.pages.dev) with MCP access. Ask for access in the MCP dialog there; we approve each person.
+- An account on [motion-builder.pages.dev](https://motion-builder.pages.dev) with MCP access. Ask for access in the MCP dialog there; it is turned on at once, or after we read the request.
 - A token from the same dialog. It starts with `mbt_` and is shown once. Claude asks for it and keeps it in its credential store.
 
 ## Try it

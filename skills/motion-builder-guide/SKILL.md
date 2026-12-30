@@ -10,7 +10,7 @@ description: >-
 
 **Read the project first, in every tool.** Before any call: its framework, its CSS (`--primary`, `--color-*`, an `@theme` block, `tailwind.config`), a brand folder or `brand.css`, `DESIGN.md`, and the components it already has. Its own look wins, and so does a Figma design they gave: map our tokens to theirs, never write over them. Only a project with no look of its own gets a new brand.
 
-Motion Builder serves original, single-file React + Tailwind v4 motion components, and whole working apps built from them, through a hosted MCP server. Your tool copies a component into the user's project; from then on the copy is theirs to change. This plugin includes five small skills, the mb-builder agent (Claude Code only: it builds a whole screen or app in its own context and reports back), and tool-specific MCP setup: Claude Code and Antigravity connect through the plugin; Codex and other tools use the setup from the MCP dialog. This is plugin version 1.0.32. `catalog.plugin` in an answer names the newest version. When that is higher, tell the person once that the Skills tab on the Motion Builder site shows how to update, and keep working from the skills in this plugin.
+Motion Builder serves original, single-file React + Tailwind v4 motion components, and whole working apps built from them, through a hosted MCP server. Your tool copies a component into the user's project; from then on the copy is theirs to change. This plugin includes five small skills, the mb-builder agent (Claude Code only: it builds a whole screen or app in its own context and reports back), and tool-specific MCP setup: Claude Code and Antigravity connect through the plugin; Codex and other tools use the setup from the MCP dialog. This is plugin version 1.0.33. `catalog.plugin` in an answer names the newest version. When that is higher, tell the person once that the Skills tab on the Motion Builder site shows how to update, and keep working from the skills in this plugin.
 
 ## Core rules
 
@@ -57,8 +57,8 @@ Offer once to add the Motion Builder block to the project's `AGENTS.md` (and, wh
 | The message says | Tell the user |
 | --- | --- |
 | No token, the token has ended (tokens work 90 days), or it is not valid any more | Make a new token in the MCP dialog on the Motion Builder site and set it in your tool's MCP setup. |
-| Access is not turned on | Motion Builder approves each person; they can ask in the MCP dialog. |
-| A limit is reached (the day's, Free's month or a pass's) | When it comes back, as the message says: the day at midnight UTC, Free's month on the 1st, a pass's calls when it ends. After the code limit, search and props still work; checks and copying by hand on the site always do. |
+| Access is not turned on | They can ask in the MCP dialog on the site: it is turned on at once, or after Motion Builder reads the request. |
+| A limit is reached (the day's, Free's month or a pass's) | When it comes back, as the message says: the day at midnight UTC, Free's month on the 1st, a pass's calls every 30 days from the day it began. After the code limit, search and props still work; checks and copying by hand on the site always do. |
 | Too many calls at once | Nothing to tell: wait the seconds it says, then go on with fewer calls. |
 | The service, or one tool, is off | It is off for now and their token is fine; carry on without it. |
 

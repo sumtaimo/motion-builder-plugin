@@ -41,7 +41,7 @@ In Next.js, load the app only in the browser: a file with `'use client'` and `dy
 - `edits` are lines to change in files you already have, so that a new screen is known. Put in each one where its `find` stands.
 - `write` are the words of a language that is not in the files. They are your work: write each into the file it names, before you show the app.
 
-**Other layouts of an app.** The café, the bank, the office and the salon answer with `layouts`: the one this is, the one that fits the trade best (`fits`), and one line for each other: `counter` (the till is the home: a café or shop), `figure` (one number leads: a bank, an office) and `dayline` (a lane for each person and the now line: a salon). Offer them in those lines, in their language, before you fetch the files, and send the name as `screen.layout` in every call; `classic` keeps the usual frame when their words chose another. A layout brings its own `App.tsx`, home screen and `layout.css`; everything else is the same files, and their brand still decides the look.
+**Other layouts of an app.** The café, bank, office, salon and kit answer with `layouts`: the one this is, the one that fits the trade best (`fits`), and one line for each other: `counter` (the till is the home: a café or shop), `figure` (one number leads: a bank, an office) and `dayline` (a lane for each person and the now line: a salon). Offer them in those lines, in their language, before you fetch the files, and send the name as `screen.layout` in every call; `classic` keeps the usual frame when their words chose another. A layout brings its own home screen and `layout.css`, mostly its own `App.tsx`; everything else is the same files, and their brand still decides the look.
 
 ## Prove it
 
